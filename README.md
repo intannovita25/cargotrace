@@ -98,7 +98,7 @@ Seeded accounts (password for all: `password123`):
 ## 5. Local Setup Instructions
 
 ### Prerequisites
-- PHP `8.3+` (with `pdo_mysql`, `pdo_sqlite`, `mbstring`, `openssl`, `curl`, `zip`)
+- PHP `8.3+` (with `pdo_mysql`, `pdo_sqlite`, `mbstring`, `openssl`, `curl`)
 - Composer `2.x`
 - Node.js `20+` & npm
 - MySQL `8.0+` (optional for local; SQLite works out of the box)
