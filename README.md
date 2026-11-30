@@ -203,6 +203,9 @@ CargoTrace includes `Dockerfile`, `docker/start.sh`, `docker-compose.yml`, and `
 - Live vessel AIS/GPS telemetry is simulated via operator tracking events rather than physical satellite transponders.
 
 ---
+Dashboard
+<img width="1896" height="2484" alt="127 0 0 1_8000_dashboard (1)" src="https://github.com/user-attachments/assets/f694a570-d00e-4c60-948b-b0744dbb220a" />
+
 
 ## 10. Attribution
 - **Laravel Framework & Sanctum**: MIT License (`laravel/laravel`, `laravel/sanctum`)
